@@ -1,0 +1,23 @@
+[project]
+name = "tokensmith"
+version = "0.1.0"
+description = "Forging NLP fluency with Hugging Face — one token at a time."
+readme = "README.md"
+authors = [
+    { name = "Nick Libertini", email = "libertini.nick@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pydantic>=2.12.5",
+    "torch>=2.10.0",
+    "transformers[sentencepiece]>=5.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.10.2,<0.11.0"]
+build-backend = "uv_build"
